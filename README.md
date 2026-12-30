@@ -1,70 +1,49 @@
-![Robotics Banner](banner.png)
+# Hi, I'm Kunsh Arora
 
-# 👋 Hi, I’m Kunsh Arora  
+I build robots, embedded systems and wearables, usually where hardware meets machine learning.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunsh-arora-b35317197)  
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)](https://github.com/KunshArora912)  
-[![Email](https://img.shields.io/badge/Email-kunsh912%40gmail.com-red?logo=gmail&logoColor=white)](mailto:kunsh912@gmail.com)  
+**Automation Engineer @ Stealth Space Startup** · Electrical & Computer Engineering, The Ohio State University (Dec 2025)
 
-🎓 **Electrical & Computer Engineering @ The Ohio State University (Dec 2025)**  
-🔧 Robotics • Embedded Linux • ROS2 • Raspberry Pi • LiDAR • Depth Cameras • Yocto • SolidWorks  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunsh-arora-b35317197)
+[![Email](https://img.shields.io/badge/Email-kunsh912%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:kunsh912@gmail.com)
 
----
+## Featured projects
 
-##  Key Projects  
--  **[PiCARWEBFINAL](https://github.com/KunshArora912/PiCARWEBFINAL)** — Latest iteration of my ROS2 + Raspberry Pi–based 4WD robot with LiDAR, web tele-operation, and simulation features. *(Updated Sep 5, 2025)*  
--  **[PiCar](https://github.com/KunshArora912/PiCar)** — Website ofr showcasing Pi car. *(Updated Aug 27, 2025)*  
--  **[CapstoneProject](https://github.com/KunshArora912/CapstoneProject)** — Robotic Waiter: CAPSTONE project integrating Raspberry Pi + Google Coral + CV/ML navigation. *(Updated Apr 15, 2025)*  
--  **[Mood_detection](https://github.com/KunshArora912/Mood_detection)** — A Python-based mood prediction system. *(Updated Aug 14, 2024)*  
--  **[Mass_Email_Sender](https://github.com/KunshArora912/Mass_Email_Sender)** — Python tool to send bulk emails. *(Updated Aug 12, 2024)*  
--  **[instagram-auto-follow-bot](https://github.com/KunshArora912/instagram-auto-follow-bot)** — Insta-follow automation script. *(Updated Aug 12, 2024)*  
--  **[Translator](https://github.com/KunshArora912/Translator)** — A real-time language translation tool. *(Updated Aug 11, 2024)*  
--  **[Stock-Prediction](https://github.com/KunshArora912/Stock-Prediction)** — Python-based stock forecasting model. *(Updated Aug 6, 2024)*  
--  **[Extractor](https://github.com/KunshArora912/Extractor)** — Mass extraction utilities in Python. *(Updated Aug 6, 2024)*  
--  **[KunshArora912](https://github.com/KunshArora912/KunshArora912)** — Config files power your GitHub profile. *(Updated Jul 25, 2024)*  
--  **[DiceBettingGame](https://github.com/KunshArora912/DiceBettingGame)** — A fun JS-based dice betting app. *(Updated Jul 25, 2024)*  
+| Project | What it is | Built with |
+|---|---|---|
+| **[Frame glasses](https://github.com/KunshArora912/frame-glasses)** | Apps, wake-fix firmware and an Android companion for Brilliant Labs Frame AR glasses | Python, Kotlin, Lua, BLE |
+| **[Robotic hand](https://github.com/KunshArora912/RoboticHand)** | Servo-driven hand that mirrors your own, tracked through a webcam | Python, MediaPipe, Arduino |
+| **[PiCar](https://github.com/KunshArora912/PiCARWEBFINAL)** | 4WD robot with LiDAR and control from the browser ([project site](https://kunsharora912.github.io/PiCar/)) | ROS2, Raspberry Pi, Flask |
+| **[Robotic waiter](https://github.com/KunshArora912/CapstoneProject)** | Senior capstone: a serving robot that uses computer vision | Raspberry Pi, OpenCV, Google Coral |
+| **[CamStream](https://github.com/KunshArora912/CamStream)** | Object detection on a live camera feed from a Jetson | Python, YOLO, Jetson |
 
+## Also building
 
----
+Side projects that are private for now:
 
-##  Experience  
-- **Field Technician @ Cartken** — Fixed 20+ delivery robots weekly, built PCB test rigs, and tackled persistent reliability challenges.  
-- **Founder @ Disbound** — Developed a social media MVP, pitched to OSU PBA.  
-- **Cybersecurity Intern @ Cerner** — Created Wi-Fi deauth-attack detection tools and presented insights to 50+ stakeholders.  
-- **Member @ Buckeye AutoDrive** — Part of OSU’s SAE/GM self-driving car competition team.  
+- **EdgeLink:** a DIY switch that moves one keyboard and mouse between two computers
+- **Kinect scanner:** turns an old Kinect into a 3D scanner
+- **G2 apps:** heads-up display apps for Even Realities G2 glasses
+- **Shooting trainer:** camera-based aim tracing for target rifle practice
 
----
+## Experience
 
-## 🛠 Tech Stack  
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)  
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white)  
-![ROS2](https://img.shields.io/badge/ROS2-22314E?logo=ros&logoColor=white)  
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white)  
-![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)  
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)  
-![Yocto](https://img.shields.io/badge/Yocto_Project-00263A?logo=yocto&logoColor=white)  
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)  
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)  
+- **Automation Engineer, Stealth Space Startup** (Jan 2026 – present)
+- **Field Technician, Cartken:** repaired 20+ delivery robots a week and built PCB test rigs
+- **Founder, Disbound:** built a social media MVP and pitched it to OSU PBA
+- **Cybersecurity Intern, Cerner:** built Wi-Fi deauth-attack detection tools and presented to 50+ stakeholders
+- **Member, Buckeye AutoDrive:** OSU's SAE/GM self-driving car competition team
 
----
+## Awards
 
-##  Achievements  
-- 🥇 Winner — MakeOHI/O HAMMERli Challenge (NSF ERC)  
-- 🥈 2nd Place — OSU Fundamentals of Engineering Design Challenge  
+- 🥇 MakeOHI/O HAMMERli Challenge (NSF ERC)
+- 🥈 OSU Fundamentals of Engineering Design Challenge
 
----
+## Tools
 
-##  GitHub Stats  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KunshArora912&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KunshArora912&layout=compact&theme=tokyonight)  
+**Languages:** Python, C/C++, Kotlin, JavaScript<br>
+**Robotics and embedded:** ROS2, Raspberry Pi, Arduino, Jetson, LiDAR, Yocto<br>
+**Vision and ML:** OpenCV, YOLO, MediaPipe<br>
+**Design and infrastructure:** SolidWorks, KiCad, Docker, Git
 
----
-
-##  Beyond Tech  
-Electronics • Robotics • AI/ML • Cloud • Embedded Linux • Cricket 🏏 • Chess ♟️  
-
----
-
-> “I love turning schematics, code, and CAD models into robots that move, think, and solve problems in the real world.”
-
+Away from the bench: cricket and chess.
